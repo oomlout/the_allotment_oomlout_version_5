@@ -1,0 +1,36 @@
+schema_version: 1
+id: legacy-20250306-102800
+text: 'Pegboard, for the #OOBB and M6 bolt enthusiast. (https://github.com/oomlout/oomlout_oobb_organizing_pegboard
+  )'
+status: published
+created_at: '2025-03-06T10:28:00+00:00'
+updated_at: '2025-03-06T10:28:00+00:00'
+published_at: '2025-03-06T10:28:00+00:00'
+revision: legacy
+attachments:
+- file: media/image.jpg
+  type: image
+  alt: ''
+legacy:
+  id: github_com_oomlout_the_allotment_oomlout_2025_03_06_10_28_00
+  source: garden/2025/03/06/10_28_00
+  cross_post:
+  - facebook_business
+  - tumblr
+  - medium
+  - taggr
+  - twitter
+  - bluesky
+  - mastadon
+  - threads
+  - instagram
+  - makerworld
+  - printables
+  - reddit_personal
+  - reddit_community
+  - pixelfed
+  - discord
+  - telegram
+  - pixelfed
+  - flickr
+  external_status: not_verified

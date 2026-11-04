@@ -1,0 +1,36 @@
+schema_version: 1
+id: legacy-20250306-101132
+text: '#OOBB Pegboard now with brackets. (https://github.com/oomlout/oomlout_oobb_part_tray_pegboard_bracket
+  ) #for_the_m6_bolt_sceptic'
+status: published
+created_at: '2025-03-06T10:11:32+00:00'
+updated_at: '2025-03-06T10:11:32+00:00'
+published_at: '2025-03-06T10:11:32+00:00'
+revision: legacy
+attachments:
+- file: media/image.jpg
+  type: image
+  alt: ''
+legacy:
+  id: github_com_oomlout_the_allotment_oomlout_2025_03_06_10_11_32
+  source: garden/2025/03/06/10_11_32
+  cross_post:
+  - facebook_business
+  - tumblr
+  - medium
+  - taggr
+  - twitter
+  - bluesky
+  - mastadon
+  - threads
+  - instagram
+  - makerworld
+  - printables
+  - pixelfed
+  - reddit_personal
+  - reddit_community
+  - discord
+  - telegram
+  - pixelfed
+  - flickr
+  external_status: not_verified

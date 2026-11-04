@@ -2,10 +2,10 @@ schema_version: 1
 namespace: the_allotment
 user: oomlout_main
 display_name: oomlout
-bio: ''
+bio: Having fun making delightfully fun open source products.
 website: ''
-avatar: ''
-banner: ''
+avatar: profile/image.png
+banner: profile/image_banner.jpg
 social: {}
 theme:
   accent: '#43634b'

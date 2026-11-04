@@ -1,0 +1,37 @@
+schema_version: 1
+id: legacy-20250306-102314
+text: 'First shots fired in my quest for the perfect measuring spoon. It''s a half
+  teaspoon on one end and a half tablespoon on the other. ( https://github.com/oomlout/oomlout_household_kitchen_utensil_measuring_scoop_experiment
+  ) #thinking_iteratively'
+status: published
+created_at: '2025-03-06T10:23:14+00:00'
+updated_at: '2025-03-06T10:23:14+00:00'
+published_at: '2025-03-06T10:23:14+00:00'
+revision: legacy
+attachments:
+- file: media/image.jpg
+  type: image
+  alt: ''
+legacy:
+  id: github_com_oomlout_the_allotment_oomlout_2025_03_06_10_23_14
+  source: garden/2025/03/06/10_23_14
+  cross_post:
+  - facebook_business
+  - tumblr
+  - medium
+  - taggr
+  - twitter
+  - bluesky
+  - mastadon
+  - threads
+  - instagram
+  - makerworld
+  - printables
+  - pixelfed
+  - discord
+  - telegram
+  - reddit_personal
+  - reddit_community
+  - pixelfed
+  - flickr
+  external_status: not_verified
