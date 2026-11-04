@@ -1,0 +1,16 @@
+schema_version: 1
+namespace: the_allotment
+user: oomlout_main
+display_name: oomlout
+bio: ''
+website: ''
+avatar: ''
+banner: ''
+social: {}
+theme:
+  accent: '#43634b'
+  background: '#f5f3ec'
+  layout: timeline
+  density: comfortable
+  width: 760
+  custom_css: ''
