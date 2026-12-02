@@ -4,11 +4,12 @@ A garden of open-source hardware, 3D prints and workshop experiments. Each publi
 
 The [main Allotment repository](https://github.com/oomlout/the_allotment_version_5) contains the publishing tools and instructions for starting your own garden.
 
-[Read the website](https://oomlout.com/the_allotment/) · [Subscribe via RSS](https://oomlout.com/the_allotment/feed.xml) · [the_allotment badge](https://oomlout.com/the_allotment/follow/follow-poster.png)
+[Read the website](https://oomlout.com/the_allotment/) · [Subscribe via RSS](https://oomlout.com/the_allotment/feed.xml) · [the_allotment badge](profile/follow-poster.png)
 
-## Follow oomlout on 16 platforms
+## Follow oomlout on 17 platforms
 
 - [Bluesky](https://bsky.app/profile/oomlout.bsky.social)
+- [Discord](https://discord.gg/xpDdyhtzu)
 - [Facebook page](https://www.facebook.com/profile.php?id=61553257906517)
 - [Facebook profile](https://www.facebook.com/oomlout)
 - [Flickr](https://www.flickr.com/photos/93152031@N07/)

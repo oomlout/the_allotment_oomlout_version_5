@@ -9,6 +9,7 @@ avatar: profile/image.png
 banner: profile/image_banner.jpg
 social:
   bluesky: https://bsky.app/profile/oomlout.bsky.social
+  discord: https://discord.gg/xpDdyhtzu
   tumblr: https://www.tumblr.com/oomlout
   mastodon: https://mastodon.social/@oomlout
   instagram: https://www.instagram.com/oomloutoomlout/
@@ -32,6 +33,7 @@ theme:
   custom_css: ''
 social_names:
   bluesky: Bluesky
+  discord: Discord
   tumblr: Tumblr
   mastodon: Mastodon
   instagram: Instagram
