@@ -1,2 +1,5 @@
 .DS_Store
 Thumbs.db
+.allotment/queue/
+.allotment/snapshots/
+.project-checkouts/

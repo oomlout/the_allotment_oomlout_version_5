@@ -11,6 +11,95 @@ attachments:
 - file: media/image.jpg
   type: image
   alt: ''
+  variants:
+    square:
+      file: media/variants/cdd40e5a846d/square-0486744f5fcc.jpg
+      width: 953
+      height: 953
+      source_sha256: e4bd6c0f03f876f64849d862d3515a37640f91aec0d940c4f4d4d593434ccf40
+      created_at: '2026-11-05T18:55:58.660181+00:00'
+      needs_review: true
+      recipe:
+        engine: cropperjs-1
+        method: centre
+        crop:
+          x: 370.5
+          y: 0.0
+          width: 953.0
+          height: 953.0
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1
+          contrast: 1
+          saturation: 1
+    portrait:
+      file: media/variants/cdd40e5a846d/portrait-d703a78f9e46.jpg
+      width: 762
+      height: 953
+      source_sha256: e4bd6c0f03f876f64849d862d3515a37640f91aec0d940c4f4d4d593434ccf40
+      created_at: '2026-11-05T18:55:58.667173+00:00'
+      needs_review: true
+      recipe:
+        engine: cropperjs-1
+        method: centre
+        crop:
+          x: 465.8
+          y: 0.0
+          width: 762.4
+          height: 953.0
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1
+          contrast: 1
+          saturation: 1
+    landscape:
+      file: media/variants/cdd40e5a846d/landscape-dcd0ed6a2377.jpg
+      width: 1694
+      height: 953
+      source_sha256: e4bd6c0f03f876f64849d862d3515a37640f91aec0d940c4f4d4d593434ccf40
+      created_at: '2026-11-05T18:55:58.692372+00:00'
+      needs_review: true
+      recipe:
+        engine: cropperjs-1
+        method: centre
+        crop:
+          x: 0.0
+          y: 0.0625
+          width: 1694
+          height: 952.875
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1
+          contrast: 1
+          saturation: 1
+    story:
+      file: media/variants/cdd40e5a846d/story-ea33c2a9552e.jpg
+      width: 536
+      height: 953
+      source_sha256: e4bd6c0f03f876f64849d862d3515a37640f91aec0d940c4f4d4d593434ccf40
+      created_at: '2026-11-05T18:55:58.697299+00:00'
+      needs_review: true
+      recipe:
+        engine: cropperjs-1
+        method: centre
+        crop:
+          x: 578.96875
+          y: 0.0
+          width: 536.0625
+          height: 953.0
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1
+          contrast: 1
+          saturation: 1
 legacy:
   id: github_com_oomlout_the_allotment_oomlout_2025_03_06_10_28_00
   source: garden/2025/03/06/10_28_00
@@ -34,3 +123,8 @@ legacy:
   - pixelfed
   - flickr
   external_status: not_verified
+tags:
+- oobb-d7c07c
+- workshop-organisation-a94968
+- pegboards-91e93f
+- m6-hardware-2e6328

@@ -1,0 +1,615 @@
+project: OOBB tool holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 64
+files:
+- file: working.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5
+    name: blade disposal olfa dc3 1 place 5x3x29d5
+    source_stls:
+    - parts/oobb_part_holder_tool_blade_disposal_olfa_dc3_1_place_5x3x29d5/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18
+    name: caliper mitutoyo 500 196 30 1 place 7x6x18
+    source_stls:
+    - parts/oobb_part_holder_tool_caliper_mitutoyo_500_196_30_1_place_7x6x18/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17
+    name: drill cleaner tdpb m3 1 place 3x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_drill_cleaner_tdpb_m3_1_place_3x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17
+    name: drill cleaner tdpb m6 1 place 3x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_drill_cleaner_tdpb_m6_1_place_3x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10
+    name: driver bit driver bit 60mm 1 place 3x3x10
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_1_place_3x3x10/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10
+    name: driver bit driver bit 60mm 4 place 5x3x10
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_4_place_5x3x10/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_6_place_7x3x10
+    name: driver bit driver bit 60mm 6 place 7x3x10
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_6_place_7x3x10/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10
+    name: driver bit driver bit 60mm 8 place 9x3x10
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_driver_bit_60mm_8_place_9x3x10/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12
+    name: driver bit quarter inch 7 place 9x3x12
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x3x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_2.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12
+    name: driver bit quarter inch 7 place 9x4x12
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_7_place_9x4x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12
+    name: driver bit quarter inch 8 place 9x3x12
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x3x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12
+    name: driver bit quarter inch 8 place 9x4x12
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_place_9x4x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12
+    name: driver bit quarter inch 8 plus 7 layered 9x3x12
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x3x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12
+    name: driver bit quarter inch 8 plus 7 layered 9x4x12
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_8_plus_7_layered_9x4x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24
+    name: driver bit quarter inch block 3 rows 9x3x24
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_3_rows_9x3x24/3dpr.stl
+    printed_pieces: 1
+    notes: One solid bit block.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36
+    name: driver bit quarter inch block 5 rows 9x3x36
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_5_rows_9x3x36/3dpr.stl
+    printed_pieces: 1
+    notes: One solid bit block.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48
+    name: driver bit quarter inch block 7 rows 9x3x48
+    source_stls:
+    - parts/oobb_part_holder_tool_driver_bit_quarter_inch_block_7_rows_9x3x48/3dpr.stl
+    printed_pieces: 1
+    notes: One solid bit block.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30
+    name: glue stick prit medium 1 place 4x5x30
+    source_stls:
+    - parts/oobb_part_holder_tool_glue_stick_prit_medium_1_place_4x5x30/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_3.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30
+    name: glue stick prit medium with knife 5x5x30
+    source_stls:
+    - parts/oobb_part_holder_tool_glue_stick_prit_medium_with_knife_5x5x30/3dpr.stl
+    printed_pieces: 2
+    notes: Both bodies from the paired STL, with each pocket facing up.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8
+    name: hex key small metric set 6 forward 5x5x8
+    source_stls:
+    - parts/oobb_part_holder_tool_hex_key_small_metric_set_6_forward_5x5x8/3dpr.stl
+    printed_pieces: 2
+    notes: One left half and one right half from the supplied STL.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8
+    name: hex key small metric set 6 reverse 5x5x8
+    source_stls:
+    - parts/oobb_part_holder_tool_hex_key_small_metric_set_6_reverse_5x5x8/3dpr.stl
+    printed_pieces: 2
+    notes: One left half and one right half from the supplied STL.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5
+    name: knife utility 17mm 1 place 3x5x29d5
+    source_stls:
+    - parts/oobb_part_holder_tool_knife_utility_17mm_1_place_3x5x29d5/3dpr.stl
+    printed_pieces: 2
+    notes: One left half and one right half from the supplied STL.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11
+    name: marker bic clear lid 1 place 3x5x11
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_bic_clear_lid_1_place_3x5x11/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11
+    name: marker bic clear lid 6 place 8x5x11
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_bic_clear_lid_6_place_8x5x11/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_holder_tool_marker_german_big_1_place_3x5x22
+    name: marker german big 1 place 3x5x22
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_german_big_1_place_3x5x22/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_holder_tool_marker_german_big_4_place_8x5x22
+    name: marker german big 4 place 8x5x22
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_german_big_4_place_8x5x22/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_holder_tool_marker_ikea_mala_1_place_3x5x16
+    name: marker ikea mala 1 place 3x5x16
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_ikea_mala_1_place_3x5x16/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_4.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_holder_tool_marker_ikea_mala_5_place_8x5x16
+    name: marker ikea mala 5 place 8x5x16
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_ikea_mala_5_place_8x5x16/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_holder_tool_marker_patterned_thick_1_place_3x5x14
+    name: marker patterned thick 1 place 3x5x14
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_patterned_thick_1_place_3x5x14/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_holder_tool_marker_patterned_thick_6_place_8x5x14
+    name: marker patterned thick 6 place 8x5x14
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_patterned_thick_6_place_8x5x14/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_holder_tool_marker_sharpie_1_place_3x5x15
+    name: marker sharpie 1 place 3x5x15
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_1_place_3x5x15/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_holder_tool_marker_sharpie_2_place_5x5x15
+    name: marker sharpie 2 place 5x5x15
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_2_place_5x5x15/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_holder_tool_marker_sharpie_5_place_8x5x15
+    name: marker sharpie 5 place 8x5x15
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_5_place_8x5x15/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_holder_tool_marker_sharpie_6_place_9x5x15
+    name: marker sharpie 6 place 9x5x15
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_6_place_9x5x15/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x1x17
+    name: marker sharpie style 13mm 1 place 3x1x17
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x1x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x5x17
+    name: marker sharpie style 13mm 1 place 3x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_style_13mm_1_place_3x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_5.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_holder_tool_marker_sharpie_style_13mm_2_place_4x5x17
+    name: marker sharpie style 13mm 2 place 4x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_style_13mm_2_place_4x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_holder_tool_marker_sharpie_style_13mm_3_place_5x5x17
+    name: marker sharpie style 13mm 3 place 5x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_style_13mm_3_place_5x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_holder_tool_marker_sharpie_style_13mm_4_place_7x5x17
+    name: marker sharpie style 13mm 4 place 7x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_style_13mm_4_place_7x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17
+    name: marker sharpie style 13mm 5 place 8x5x17
+    source_stls:
+    - parts/oobb_part_holder_tool_marker_sharpie_style_13mm_5_place_8x5x17/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66
+    name: mixed tools basic stand bench 7x10x66
+    source_stls:
+    - parts/oobb_part_holder_tool_mixed_tools_basic_stand_bench_7x10x66/3dpr.stl
+    printed_pieces: 1
+    notes: One upright bench stand.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14
+    name: nozzle changer tdpb 1 place 3x5x14
+    source_stls:
+    - parts/oobb_part_holder_tool_nozzle_changer_tdpb_1_place_3x5x14/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12
+    name: pliers needle nose 130mm 1 place 5x5x12
+    source_stls:
+    - parts/oobb_part_holder_tool_pliers_needle_nose_130mm_1_place_5x5x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31
+    name: screwdriver picquic teeny turner 1 place 3x3x31
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_picquic_teeny_turner_1_place_3x3x31/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20
+    name: screwdriver precision tall hex 60mm m1d5 1 place 3x5x20
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m1d5_1_place_3x5x20/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_6.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20
+    name: screwdriver precision tall hex 60mm m2 1 place 3x5x20
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2_1_place_3x5x20/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20
+    name: screwdriver precision tall hex 60mm m2d5 1 place 3x5x20
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_1_place_3x5x20/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20
+    name: screwdriver precision tall hex 60mm m2d5 2 place 5x5x20
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_2_place_5x5x20/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_4_place_7x5x20
+    name: screwdriver precision tall hex 60mm m2d5 4 place 7x5x20
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_4_place_7x5x20/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20
+    name: screwdriver precision tall hex 60mm m2d5 5 place 9x5x20
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_precision_tall_hex_60mm_m2d5_5_place_9x5x20/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38
+    name: screwdriver quikpik 200mm with knife 5x5x38
+    source_stls:
+    - parts/oobb_part_holder_tool_screwdriver_quikpik_200mm_with_knife_5x5x38/3dpr.stl
+    printed_pieces: 2
+    notes: One left half and one right half from the supplied STL.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13
+    name: side cutters generic 110mm 1 place 5x5x13
+    source_stls:
+    - parts/oobb_part_holder_tool_side_cutters_generic_110mm_1_place_5x5x13/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_holder_tool_spanner_m10_1_place_3x5x9
+    name: spanner m10 1 place 3x5x9
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m10_1_place_3x5x9/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_holder_tool_spanner_m10_2_place_5x5x9
+    name: spanner m10 2 place 5x5x9
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m10_2_place_5x5x9/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_7.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_holder_tool_spanner_m10_3_place_7x5x9
+    name: spanner m10 3 place 7x5x9
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m10_3_place_7x5x9/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_holder_tool_spanner_m10_4_place_9x5x9
+    name: spanner m10 4 place 9x5x9
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m10_4_place_9x5x9/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_holder_tool_spanner_m13_1_place_3x5x10
+    name: spanner m13 1 place 3x5x10
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m13_1_place_3x5x10/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10
+    name: spanner m13 m10 m8 m7 4 place 9x5x10
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m13_m10_m8_m7_4_place_9x5x10/3dpr.stl
+    printed_pieces: 2
+    notes: One left half and one right half from the supplied STL.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: oobb_part_holder_tool_spanner_m21_1_place_5x5x12
+    name: spanner m21 1 place 5x5x12
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m21_1_place_5x5x12/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5
+    name: spanner m7 1 place 3x5x6d5
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m7_1_place_3x5x6d5/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5
+    name: spanner m8 1 place 3x5x7d5
+    source_stls:
+    - parts/oobb_part_holder_tool_spanner_m8_1_place_3x5x7d5/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44
+    name: tape measure stanley 1 30 696 1 place 7x3x44
+    source_stls:
+    - parts/oobb_part_holder_tool_tape_measure_stanley_1_30_696_1_place_7x3x44/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34
+    name: timer round 80mm 1 place 7x3x34
+    source_stls:
+    - parts/oobb_part_holder_tool_timer_round_80mm_1_place_7x3x34/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+- file: working_8.3mf
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13
+    name: wire strippers generic 120mm 1 place 5x5x13
+    source_stls:
+    - parts/oobb_part_holder_tool_wire_strippers_generic_120mm_1_place_5x5x13/3dpr.stl
+    printed_pieces: 2
+    notes: Two prints of the holder half.
+makerworld:
+  category: null
+  license: CC BY-SA
+  design_type: Original
+  design_credits: Oomlout. These holders build on Oomlout’s vertical tool holders
+    and OOBB version 4.
+  original_model_url: null
+  assembly: Choose a plate for your tool. For a two-piece wall holder, face the pockets
+    inward, align the mounting holes and fit the holder with the opening up. The bit
+    blocks and bench stand each print in one piece. See the plate notes and the individual
+    holder guide for the assembly and loading sequence.
+  hardware: Supply mounting hardware to suit your mounting surface. The workshop photo
+    shows optional printed bolt covers and an OOBB captive nut plate.
+  credit_urls:
+  - https://github.com/oomlout/oomlout_oobb_part_tool_holder_vertical
+  - https://github.com/oomlout/oomlout_oobb_version_4
+  assembly_url: https://github.com/oomlout/oomlout_oobb_part_holder_tool_version_5#assembly
+  hardware_urls:
+  - https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5
+  - https://github.com/oomlout/oomlout_oobb_part_plate_captive_nut_version_5
+  category_browser_url: https://makerworld.com/en/3d-models
+  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
+  field_inputs:
+    category: single_category_choice
+    license: license_permission_choices
+    design_type: upload_type_choice
+    design_credits: description_text
+    original_model_url: source_link_for_remix
+    printer: 3mf_profile
+    nozzle_diameter_mm: 3mf_profile
+    material: 3mf_profile
+    print_settings: 3mf_profile
+    profile_name: text
+    profile_description: text
+    assembly: description_text
+    hardware: description_text
+  model_name: OOBB tool holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  material: PLA
+  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+  filament_colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: true
+    support_type: tree(auto)
+  print_profiles:
+  - file: working.3mf
+    name: OOBB tool holders · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 15% grid infill.
+  - file: working_2.3mf
+    name: OOBB tool holders · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_3.3mf
+    name: OOBB tool holders · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_4.3mf
+    name: OOBB tool holders · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_5.3mf
+    name: OOBB tool holders · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_6.3mf
+    name: OOBB tool holders · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_7.3mf
+    name: OOBB tool holders · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_8.3mf
+    name: OOBB tool holders · 64
+    description: Catalogue plate 64. PLA, 0.2 mm layers, 2 walls and 15% grid infill.

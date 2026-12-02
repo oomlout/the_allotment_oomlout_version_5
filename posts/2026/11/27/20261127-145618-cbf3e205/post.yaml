@@ -1,0 +1,104 @@
+schema_version: 1
+id: 20261127-145618-cbf3e205
+text: 'Working on #oobb compatible tool storage! All the tools needed for printing
+  now with their own place. I still misplace the glue stick. #project_on_github #oomlout_oobb_part_holder_tool_version_5'
+created_at: '2026-11-27T14:57:03.349227+00:00'
+updated_at: '2026-11-27T15:00:17.215043+00:00'
+status: published
+attachments:
+- file: media/21973ffe8b-PXL_20261123_092323730.jpg
+  type: image
+  alt: ''
+  variants:
+    landscape:
+      file: media/variants/aea5f2466fd9/landscape-51b228d8d98e.jpg
+      width: 1505
+      height: 847
+      source_sha256: 23b6e0fa2376cbec46a36007ac660fb382e660e522e516c13b7d4e346f60ef1f
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 79.91555555555553
+          y: 33.88
+          width: 1505.7777777777776
+          height: 847
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-27T14:57:39.952692+00:00'
+      needs_review: false
+    portrait:
+      file: media/variants/aea5f2466fd9/portrait-5b02ffc56258.jpg
+      width: 774
+      height: 967
+      source_sha256: 23b6e0fa2376cbec46a36007ac660fb382e660e522e516c13b7d4e346f60ef1f
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 299.06000000000006
+          y: 0
+          width: 774.4
+          height: 968
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-27T14:57:39.984693+00:00'
+      needs_review: false
+    square:
+      file: media/variants/aea5f2466fd9/square-3bf4307741dc.jpg
+      width: 968
+      height: 968
+      source_sha256: 23b6e0fa2376cbec46a36007ac660fb382e660e522e516c13b7d4e346f60ef1f
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 398.28000000000003
+          y: 0
+          width: 968
+          height: 968
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-27T14:57:40.015209+00:00'
+      needs_review: false
+    story:
+      file: media/variants/aea5f2466fd9/story-d3fd787f61d4.jpg
+      width: 544
+      height: 968
+      source_sha256: 23b6e0fa2376cbec46a36007ac660fb382e660e522e516c13b7d4e346f60ef1f
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 343.83000000000004
+          y: 0
+          width: 544.5
+          height: 968
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-27T14:57:40.025208+00:00'
+      needs_review: false
+tags:
+- oobb-d7c07c
+- oomlout-oobb-part-holder-tool-version-5-9bb86e
+github_repo: ''
+links: []
+published_at: '2026-11-27T15:00:31.100090+00:00'
+revision: f29c3564710e7347
+sowing_overrides: {}

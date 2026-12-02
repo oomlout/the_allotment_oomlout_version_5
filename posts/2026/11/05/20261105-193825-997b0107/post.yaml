@@ -1,0 +1,113 @@
+schema_version: 1
+id: 20261105-193825-997b0107
+text: 'Back to working on the allotment! This means lots of platform icons in the
+  tab bar! #so_many_platforms_these_days'
+created_at: '2026-11-05T19:38:33.679017+00:00'
+updated_at: '2026-11-05T20:34:52.984166+00:00'
+status: published
+attachments:
+- file: media/b71ffa62f5-PXL_20261105_102906499.jpg
+  type: image
+  alt: ''
+  variants:
+    landscape:
+      file: media/variants/4333590d2655/landscape-4bd011dae5de.jpg
+      width: 1205
+      height: 677
+      source_sha256: 30249eac78b2b1673610da3fcc68193df77956d3b5dcb52ed8ad72c83d34a34a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 0.05555555555553525
+          y: 290.39999999999986
+          width: 1204.6222222222223
+          height: 677.6000000000001
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-05T19:39:42.356654+00:00'
+      needs_review: false
+    portrait:
+      file: media/variants/4333590d2655/portrait-3bca0b7ae132.jpg
+      width: 515
+      height: 643
+      source_sha256: 30249eac78b2b1673610da3fcc68193df77956d3b5dcb52ed8ad72c83d34a34a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 526.5400000000001
+          y: 321.86
+          width: 514.976
+          height: 643.72
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-05T19:39:42.356654+00:00'
+      needs_review: false
+    square:
+      file: media/variants/4333590d2655/square-41e4fb7484b2.jpg
+      width: 702
+      height: 702
+      source_sha256: 30249eac78b2b1673610da3fcc68193df77956d3b5dcb52ed8ad72c83d34a34a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 461.2
+          y: 266.2
+          width: 701.8
+          height: 701.8
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-05T19:39:42.375430+00:00'
+      needs_review: false
+    story:
+      file: media/variants/4333590d2655/story-ca7b5c9770ea.jpg
+      width: 375
+      height: 668
+      source_sha256: 30249eac78b2b1673610da3fcc68193df77956d3b5dcb52ed8ad72c83d34a34a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 588.25
+          y: 300.08
+          width: 375.705
+          height: 667.92
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-05T19:39:42.382431+00:00'
+      needs_review: false
+  display_variant: original
+tags:
+- the-allotment-8ef90b
+github_repo: https://github.com/oomlout/the_allotment_version_5
+links:
+- url: https://github.com/oomlout/the_allotment_version_5
+  kind: github
+  title: GitHub - oomlout/the_allotment_version_5
+  description: Contribute to oomlout/the_allotment_version_5 development by creating
+    an account on GitHub.
+  site_name: GitHub
+  fetched_at: '2026-11-05T20:33:59.416486+00:00'
+  resolved_url: https://github.com/oomlout/the_allotment_version_5
+  status: ready
+published_at: '2026-11-05T20:36:38.613420+00:00'
+revision: a318b436a2b77b8b
+sowing_overrides: {}

@@ -1,0 +1,146 @@
+schema_version: 1
+id: 20261201-093251-7752a319
+text: 'Quite pleased with the current state of my filament storage project. It nicely
+  holds five spools in the front and 5 refills behind in a single IKEA Kallax cube.
+  #files_on_github #three_d_printing_filament_storage_kallax_holder'
+created_at: '2026-12-01T09:33:16.548926+00:00'
+updated_at: '2026-12-01T09:38:06.635324+00:00'
+status: published
+attachments:
+- file: media/9b8065eee1-PXL_20261125_103213881.jpg
+  type: image
+  alt: ''
+  variants:
+    landscape:
+      file: media/variants/9bd69a6f5ca1/landscape-019132bc69c7.jpg
+      width: 1367
+      height: 769
+      source_sha256: d2afc786bd70f1a810c5567330fdc74fd652483056155fd022cf6970d5815d4a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 123.46708463949842
+          y: 97.32249216300937
+          width: 1367.7701149425286
+          height: 769.3706896551723
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-12-01T09:33:56.491480+00:00'
+      needs_review: false
+    portrait:
+      file: media/variants/9bd69a6f5ca1/portrait-5ba691ef9314.jpg
+      width: 754
+      height: 942
+      source_sha256: d2afc786bd70f1a810c5567330fdc74fd652483056155fd022cf6970d5815d4a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 337.33291536050154
+          y: 0
+          width: 754.4
+          height: 943
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-12-01T09:33:56.495490+00:00'
+      needs_review: false
+    square:
+      file: media/variants/9bd69a6f5ca1/square-e1c24e89cb0b.jpg
+      width: 943
+      height: 943
+      source_sha256: d2afc786bd70f1a810c5567330fdc74fd652483056155fd022cf6970d5815d4a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 366.5
+          y: 0
+          width: 943
+          height: 943
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-12-01T09:33:56.501503+00:00'
+      needs_review: false
+    story:
+      file: media/variants/9bd69a6f5ca1/story-c3428145111e.jpg
+      width: 530
+      height: 942
+      source_sha256: d2afc786bd70f1a810c5567330fdc74fd652483056155fd022cf6970d5815d4a
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 530.7499020376175
+          y: 0
+          width: 530.4374999999999
+          height: 943
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-12-01T09:33:56.504088+00:00'
+      needs_review: false
+title: Filament and Kallax Together At Last
+content_mode: notes
+prompt_notes: ''
+full_post: ''
+model:
+  category: 3D Printer / Test Models
+seed_kind: project
+tags:
+- 3d-printing-f5bdd7
+- oobb-d7c07c
+- three-d-printing-filament-storage-kallax-holder-a81de5
+github_repo: https://github.com/oomlout/three_d_printing_filament_storage_kallax_holder
+links:
+- url: https://github.com/oomlout/three_d_printing_filament_storage_kallax_holder
+  kind: github
+  title: GitHub - oomlout/three_d_printing_filament_storage_kallax_holder
+  description: Contribute to oomlout/three_d_printing_filament_storage_kallax_holder
+    development by creating an account on GitHub.
+  site_name: GitHub
+  fetched_at: '2026-12-01T09:36:43.977419+00:00'
+  resolved_url: https://github.com/oomlout/three_d_printing_filament_storage_kallax_holder
+  status: ready
+project_source:
+  repository: https://github.com/oomlout/three_d_printing_filament_storage_kallax_holder
+  source: local checkout
+  commit: c66a49f3679f64ee0cbc0552cab844f036fe7d10
+  readme: "# KALLAX filament holders\r\n\r\n3D-printable holders for storing 3D printer\
+    \ filament in an IKEA KALLAX shelving unit. One cell holds five reels at the front\
+    \ and five strapped filament refills without spools on a raised rear row. This\
+    \ repository includes printable files, editable source and illustrated assembly\
+    \ instructions.\r\n\r\nThis is an entirely AI-generated coding project. The source\
+    \ code is largely unreadable by humans, but usable generated files are included.\
+    \ It is published so others can use their own AI tools to understand, modify and\
+    \ regenerate the design. Physical fit and load capacity have not been tested.\r\
+    \n\r\n> AI-generated CAD images and instructions. Errors possible.\r\n\r\n## Versions\r\
+    \n\r\n| Image | Version and description | Main README | HTML assembly instructions\
+    \ | PDF download |\r\n| --- | --- | --- | --- | --- |\r\n| [![AI-generated CAD:\
+    \ KALLAX filament holders](parts/project_github_oomlout_three_d_printing_filament_storage_kallax_one_cell_kit/assembly/readme/thumbnail.png)](parts/project_github_oomlout_three_d_printing_filament_storage_kallax_one_cell_kit/README.md)\
+    \ | [**One cell kit**](parts/project_github_oomlout_three_d_printing_filament_storage_kallax_one_cell_kit/README.md)<br>Four\
+    \ short and four tall frames; four adjustable M6 rails. Five front reels and five\
+    \ rear refills. | [Assembly](parts/project_github_oomlout_three_d_printing_filament_storage_kallax_one_cell_kit/README.md#assembly)\
+    \ | Hosting pending · [Download HTML](parts/project_github_oomlout_three_d_printing_filament_storage_kallax_one_cell_kit/assembly/assembly_instructions.html)\
+    \ | [Download PDF](parts/project_github_oomlout_three_d_printing_filament_storage_kallax_one_cell_kit/assembly/assembly_instructions.pdf)\
+    \ |\r\n"
+  readme_truncated: false
+  local_changes: false
+published_at: '2026-12-01T10:01:56.625369+00:00'
+revision: 74e870c7a493f94c
+sowing_overrides: {}

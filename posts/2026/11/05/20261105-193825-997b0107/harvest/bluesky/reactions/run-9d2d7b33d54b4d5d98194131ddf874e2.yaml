@@ -1,0 +1,36 @@
+url: https://bsky.app/profile/oomlout.bsky.social/post/3mzr5g7ajfs2m
+author: oomlout.bsky.social
+post_id: 3mzr5g7ajfs2m
+captured_at: '2026-11-08T00:31:45.401900+00:00'
+verified: true
+sent: false
+text: 'Back to working on the allotment! This means lots of platform icons in the
+  tab bar! #so_many_platforms_these_days'
+counts:
+  likes:
+    value: 0
+    display: Like (0 likes)
+    approximate: false
+  reposts: null
+  quotes: null
+  replies:
+    value: 0
+    display: Reply (0 replies)
+    approximate: false
+  saves: null
+  views: null
+  interactions: null
+replies: []
+scope: visible_thread_with_expanded_replies
+captured_post_text: 'oomlout @oomlout.bsky.social Back to working on the allotment!
+  This means lots of platform icons in the tab bar! #so_many_platforms_these_days
+  00:22 · 8 Nov 2026 Everybody can reply'
+limits: []
+pages_visited:
+- https://bsky.app/profile/oomlout.bsky.social/post/3mzr5g7ajfs2m
+expansions: 0
+complete: false
+availability: Only rendered information is available; hidden, deleted, unloaded or
+  inaccessible replies and metrics may be absent.
+run_id: run-9d2d7b33d54b4d5d98194131ddf874e2
+source_revision: aa293647821f27f4

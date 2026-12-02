@@ -1,0 +1,113 @@
+schema_version: 1
+id: 20261114-134646-9063a7f8
+text: Getting our cycloidal gearbox on!
+created_at: '2026-11-14T13:47:28.019351+00:00'
+updated_at: '2026-11-14T13:49:59.284765+00:00'
+status: published
+attachments:
+- file: media/1b8babc52f-PXL_20261104_105301049.jpg
+  type: image
+  alt: ''
+  variants:
+    landscape:
+      file: media/variants/67abf890ecd8/landscape-a30a09373f01.jpg
+      width: 1720
+      height: 968
+      source_sha256: d51c4f5079d8ce1054f354c87267150928cb0ef09034cfb16099cd00ed398b5e
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 0.05555555555553525
+          y: 0
+          width: 1720.8888888888887
+          height: 968
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-14T13:49:58.581414+00:00'
+      needs_review: false
+    portrait:
+      file: media/variants/67abf890ecd8/portrait-91094a58233a.jpg
+      width: 774
+      height: 967
+      source_sha256: d51c4f5079d8ce1054f354c87267150928cb0ef09034cfb16099cd00ed398b5e
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 403.12000000000006
+          y: 0
+          width: 774.4
+          height: 968
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-14T13:49:58.586930+00:00'
+      needs_review: false
+    square:
+      file: media/variants/67abf890ecd8/square-b323cfde5056.jpg
+      width: 727
+      height: 727
+      source_sha256: d51c4f5079d8ce1054f354c87267150928cb0ef09034cfb16099cd00ed398b5e
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 453.2281818181819
+          y: 100.54727272727285
+          width: 727.272727272727
+          height: 727.272727272727
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-14T13:49:58.590930+00:00'
+      needs_review: false
+    story:
+      file: media/variants/67abf890ecd8/story-ca0e6afd8e5d.jpg
+      width: 544
+      height: 968
+      source_sha256: d51c4f5079d8ce1054f354c87267150928cb0ef09034cfb16099cd00ed398b5e
+      recipe:
+        engine: cropperjs-1
+        crop:
+          x: 542.27
+          y: 0
+          width: 544.5
+          height: 968
+          rotate: 0
+          scaleX: 1
+          scaleY: 1
+        adjustments:
+          brightness: 1.05
+          contrast: 1.12
+          saturation: 1.15
+      created_at: '2026-11-14T13:49:58.597104+00:00'
+      needs_review: false
+tags:
+- 3d-printing-f5bdd7
+- oobb-d7c07c
+- motor-gearbox-cycloidal-563c79
+github_repo: https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5
+links:
+- url: https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5
+  kind: github
+  title: GitHub - oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5
+  description: Contribute to oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5
+    development by creating an account on GitHub.
+  site_name: GitHub
+  fetched_at: '2026-11-14T13:49:58.618746+00:00'
+  resolved_url: https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5
+  status: ready
+published_at: '2026-11-14T18:14:05.807528+00:00'
+revision: 99b34810486fa3bc
+sowing_overrides: {}

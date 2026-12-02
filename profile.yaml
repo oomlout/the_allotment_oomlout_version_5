@@ -4,13 +4,45 @@ user: oomlout_main
 display_name: oomlout
 bio: Having fun making delightfully fun open source products.
 website: ''
+site_url: https://oomlout.com/the_allotment/
 avatar: profile/image.png
 banner: profile/image_banner.jpg
-social: {}
+social:
+  bluesky: https://bsky.app/profile/oomlout.bsky.social
+  tumblr: https://www.tumblr.com/oomlout
+  mastodon: https://mastodon.social/@oomlout
+  instagram: https://www.instagram.com/oomloutoomlout/
+  threads: https://www.threads.net/@oomloutoomlout
+  twitter: https://twitter.com/oomlout
+  medium: https://medium.com/@aaron.oomlout
+  telegram: http://t.me/oomloutT
+  facebook: https://www.facebook.com/oomlout
+  facebook_business: https://www.facebook.com/profile.php?id=61553257906517
+  makerworld: https://makerworld.com/en/@oomlout
+  printables: https://www.printables.com/@oomlout_642239/activity
+  pixelfed: https://pixelfed.social/i/web/profile/784759347584444407
+  flickr: https://www.flickr.com/photos/93152031@N07/
+  whatsapp_channel: https://whatsapp.com/channel/0029VbDuTPhLI8Yfa5aWQf2y
 theme:
-  accent: '#43634b'
-  background: '#f5f3ec'
-  layout: timeline
+  accent: '#00b1b7'
+  background: '#fcfdfc'
+  layout: cards
   density: comfortable
-  width: 760
+  width: 1120
   custom_css: ''
+social_names:
+  bluesky: Bluesky
+  tumblr: Tumblr
+  mastodon: Mastodon
+  instagram: Instagram
+  threads: Threads
+  twitter: Twitter / X
+  medium: Medium
+  telegram: Telegram
+  facebook: Facebook profile
+  facebook_business: Facebook page
+  makerworld: MakerWorld
+  printables: Printables
+  pixelfed: Pixelfed
+  flickr: Flickr
+  whatsapp_channel: WhatsApp channel
